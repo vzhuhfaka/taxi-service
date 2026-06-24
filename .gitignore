@@ -1,0 +1,17 @@
+# Зависимости
+node_modules/
+taxi-backend/node_modules/
+taxi-backend/dist/
+/dist
+/npm-debug.log*
+
+# Локальные переменные окружения (пароли, ключи БД)
+.env
+.env.local
+
+# Логи и кэш IDE
+/documentation/
+.tsconfig.tsbuildinfo
+.idea/
+.vscode/
+taxi-backend/documentation/
